@@ -32,7 +32,7 @@ Built with **C# and Windows Forms** as a personal learning project to practice p
 
 ## Screenshot
 
-![UnitConvertor Screenshot](screenshots/unitconvertor.png)
+![UnitConvertor Screenshot](unitconvertor.png)
 
 ## Technologies
 
